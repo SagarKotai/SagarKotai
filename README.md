@@ -1,301 +1,228 @@
-<!-- TOP BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,25:111827,50:1f2937,75:1e40af,100:3b82f6&height=190&section=header&text=Sagar%20Kotai&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20|%20AI%20Systems%20Engineer&descAlignY=58"/>
-
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<!-- GLITCH TYPING -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2500&pause=700&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=920&height=105&lines=Hey%2C+I%27m+Sagar+Kotai;Building+production-grade+AI+systems;Full-stack+engineer+%7C+SaaS+architect;Multi-agent+AI+%7C+Offline-first+apps" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,30:1e293b,60:1e40af,100:3b82f6&height=220&section=header&text=Sagar%20Kotai&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Systems%20Architect%20%E2%80%A2%20SaaS%20Builder&descAlignY=58&descSize=18"/>
+
+<a href="https://linkedin.com/in/sagar-kotai-tech"><img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sagarkotai9899@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.swadsync.in"><img src="https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/SagarKotai"><img src="https://img.shields.io/badge/Open_Source-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=900&height=40&lines=Architecting+production+AI+systems+at+scale;Shipping+SaaS+products+used+by+real+businesses;Designing+offline-first%2C+real-time+architectures;Building+multi-agent+workflows+with+LangGraph" />
 
 <br/>
 
-<!-- MATRIX LINE -->
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=14&duration=4000&pause=1000&color=94A3B8&center=true&vCenter=true&width=720&height=26&lines=MERN+|+FastAPI+|+LangGraph+|+RAG+|+Redis+|+Docker" />
-
-<br/><br/>
-
-<!-- SOCIALS -->
-<a href="https://linkedin.com/in/sagar-kotai-tech">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:sagarkotai9899@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/SagarKotai">
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=SagarKotai&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=SagarKotai&style=flat-square&color=2563eb&label=Profile+Views"/>
+<img src="https://img.shields.io/github/followers/SagarKotai?style=flat-square&color=2563eb&label=Followers"/>
+<img src="https://img.shields.io/badge/Open_to-Full--Time_%26_Contract-22c55e?style=flat-square"/>
 
 </div>
 
 ---
 
-<img align="right" width="380" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3ZudjF4a3VhZnA5b2VydzQ4dW95bnF1bnhmYjBzdm15bHZpMjB4diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<!-- ===================== ABOUT ===================== -->
 
-# `> whoami`
+## About Me
+
+I'm a **Full-Stack & AI Systems Engineer** based in Udaipur, India, focused on shipping production-grade software — not prototypes. My work spans **multi-agent AI pipelines, offline-first SaaS, and real-time distributed systems** used by real businesses.
+
+> **What I bring to a team:** end-to-end product ownership — from system design, to backend architecture, to AI integration, to the polished UI a customer actually pays for.
 
 ```ts
 const sagar = {
-    role: "Full-Stack and AI Systems Engineer",
-
-    location: "Udaipur, Rajasthan, India",
-
-    focus: [
-        "AI systems",
-        "Multi-agent workflows",
-        "Offline-first SaaS",
-        "Real-time architectures"
-    ],
-
-    currently_building: [
-        "Production AI SaaS",
-        "LangGraph agents",
-        "Scalable backend systems"
-    ],
-
-    tech_stack: {
-        frontend: ["React", "Next.js", "TypeScript"],
-        backend: ["Node.js", "FastAPI", "MongoDB", "Redis"],
-        ai: ["LangChain", "LangGraph", "RAG", "LLMs"]
-    },
-
-    philosophy: "Build systems that survive real-world scale."
+  role:       "Full-Stack & AI Systems Engineer",
+  location:   "Udaipur, India  |  Open to Remote",
+  focus:      ["AI Agents", "SaaS Architecture", "Real-time Systems"],
+  shipping:   ["SwadSync (POS SaaS)", "LeadForge (AI Agents)", "PropRadar"],
+  philosophy: "Build systems that survive real-world scale.",
+  status:     "Open to Full-Time & Contract opportunities"
 };
 ```
 
-<br clear="right"/>
+---
+
+<!-- ===================== HIGHLIGHTS ===================== -->
+
+## Highlights
+
+| | |
+|---|---|
+| **Master-tier Quant Researcher** | Top ~8% globally on WorldQuant Brain, $2,000 performance bonus |
+| **Production SaaS Shipped** | SwadSync — live restaurant POS with paying customers |
+| **AI Systems** | 5-agent LangGraph pipelines, RAG, deterministic + LLM scoring |
+| **Architecture** | Offline-first sync, multi-tenant RBAC, event-driven backends |
 
 ---
 
-# Tech Arsenal
+<!-- ===================== TECH STACK ===================== -->
+
+## Tech Stack
 
 <div align="center">
-
-### AI and ML
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow"/>
-
-<br/>
-
-### Full Stack
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,typescript,redux,express"/>
-
-<br/>
-
-### Database and Infra
-
-<img src="https://skillicons.dev/icons?i=mongodb,redis,docker,git,linux"/>
+ **Languages** <br/>
+<img src="https://skillicons.dev/icons?i=ts,js,python,cpp"/>
+ **Frontend** <br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,electron"/>
+ **Backend & APIs** <br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,socketio"/>
+ **AI / ML** <br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-3B82F6?style=for-the-badge"/>
+ **Data & Infra** <br/>
+<img src="https://skillicons.dev/icons?i=mongodb,redis,postgres,docker,linux,git,github"/>
 
 </div>
 
 ---
 
-# Signature Builds
+<!-- ===================== FEATURED PROJECTS ===================== -->
 
-<div align="center">
+## Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-## SwadSync
+### SwadSync **Offline-first Restaurant POS SaaS** 
+A production POS platform serving real restaurants. Works fully offline, syncs across devices on LAN, and pushes to cloud when online.
+ **Impact** - Live paying customers
+- Multi-device LAN sync with conflict resolution
+- WhatsApp bill delivery + Razorpay subscriptions
+ **Stack:** `React` · `Node.js` · `MongoDB` · `Electron` · `Redis` · `Socket.IO`
 
-### Offline-first Restaurant POS SaaS
-
-```bash
-> Real businesses.
-> Real users.
-> Real-world scale.
-```
-
-### Features
-
-- LAN real-time sync
-- Offline .exe + Cloud PWA
-- WhatsApp bill delivery
-- Razorpay SaaS billing
-- Multi-device synchronization
-
-### Stack
-
-`React` `Node.js` `MongoDB`
-`Electron` `Redis` `Socket.IO`
-
-### Links
-
-[Website](https://www.swadsync.in)
+[ **→ Live Site** ](https://www.swadsync.in)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
+### LeadForge **Multi-Agent AI Lead Intelligence** 
+A 5-agent LangGraph workflow that scores, enriches, and writes personalized outreach for B2B leads — autonomously.
+ **Impact** - Reduced manual qualification by an order of magnitude
+- AI-generated outreach with measurable reply lift
+- FastAPI + React full SaaS dashboard
+ **Stack:** `Python` · `FastAPI` · `LangGraph` · `React`
 
-## LeadForge
-
-### Multi-agent AI Lead Intelligence System
-
-```bash
-> AI agents reasoning over lead pipelines.
-```
-
-### Features
-
-- 5-agent LangGraph workflow
-- AI lead scoring
-- Personalized outreach generation
-- FastAPI AI layer
-- SaaS analytics dashboard
-
-### Stack
-
-`Python` `FastAPI`
-`LangGraph` `React`
-
-### Links
-
-[GitHub](https://github.com/SagarKotai/LeadForge)
+[ **→ GitHub** ](https://github.com/SagarKotai/LeadForge)
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-## PropRadar
+### PropRadar **AI Real Estate Intelligence** 
+Combines deterministic multi-signal scoring with LLM reasoning to surface high-potential properties in Indian markets.
+ **Impact** - Hybrid scoring engine (rules + AI)
+- LangGraph agent pipeline for property analysis
+- India-focused market signals
+ **Stack:** `FastAPI` · `Node.js` · `React` · `LangGraph`
 
-### AI Real Estate Intelligence Platform
-
-```bash
-> Deterministic scoring plus AI reasoning.
-```
-
-### Features
-
-- Multi-signal scoring engine
-- AI-powered property analysis
-- LangGraph agent pipeline
-- India-focused real estate insights
-
-### Stack
-
-`FastAPI` `Node.js`
-`React` `LangGraph`
-
-### Links
-
-[GitHub](https://github.com/SagarKotai/propRadar)
+[ **→ GitHub** ](https://github.com/SagarKotai/propRadar)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
-
-## Campusyantra
-
-### Multi-tenant School ERP SaaS
-
-```bash
-> Full institution management ecosystem.
-```
-
-### Features
-
-- RBAC architecture
-- Payroll and taxation engine
-- Academic workflow automation
-- Tenant-isolated infrastructure
-
-### Stack
-
-`Next.js` `MongoDB`
-`Redux` `Node.js`
+### Campusyantra **Multi-Tenant School ERP** 
+Full-institution management SaaS with role-based access, payroll, and academic workflows under tenant-isolated infra.
+ **Impact** - True multi-tenant architecture
+- Payroll + taxation engine
+- End-to-end academic automation
+ **Stack:** `Next.js` · `MongoDB` · `Redux` · `Node.js`
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
 
-# Architecture DNA
+<!-- ===================== ARCHITECTURE ===================== -->
+
+## How I Design Systems
 
 ```mermaid
 flowchart LR
-    A[Offline-first client] --> B[Local store]
-    B --> C[Sync engine]
-    C --> D[Edge API]
-    D --> E[Core services]
-    E --> F[Event bus]
-    F --> G[Analytics and AI layer]
-    C --> H[Conflict resolver]
-    H --> B
+    A[Offline-first Client] --> B[(Local Store)]
+    B <--> H[Conflict Resolver]
+    B --> C[Sync Engine]
+    C --> D[Edge API Gateway]
+    D --> E[Core Services]
+    E --> F[(Event Bus)]
+    F --> G[Analytics + AI Layer]
+    G --> D
+
+    style A fill:#1e40af,stroke:#3b82f6,color:#fff
+    style G fill:#1e40af,stroke:#3b82f6,color:#fff
+    style D fill:#0f172a,stroke:#3b82f6,color:#fff
 ```
+ **Principles I optimize for:** resilience under network failure, conflict-free local writes, observability, and clean service boundaries.
 
 ---
 
-# GitHub Analytics
+<!-- ===================== STATS ===================== -->
+
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SagarKotai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=3B82F6&icon_color=3B82F6&text_color=C9D1D9"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SagarKotai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=3B82F6&icon_color=3B82F6&text_color=C9D1D9"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=SagarKotai&theme=tokyonight&hide_border=true&background=0B1220&stroke=3B82F6&ring=3B82F6&fire=2563EB&currStreakLabel=3B82F6"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SagarKotai&theme=tokyonight&hide_border=true&background=0B1220&stroke=3B82F6&ring=3B82F6&fire=2563EB"/>
+<br/>
 
-<br/><br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarKotai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=3B82F6&text_color=C9D1D9"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarKotai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=3B82F6&text_color=C9D1D9&langs_count=8"/>
+<img height="170" src="https://github-profile-trophy.vercel.app/?username=SagarKotai&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=8"/>
 
 </div>
 
 ---
 
-# Achievement Unlocked
+<!-- ===================== RECOGNITION ===================== -->
 
-<div align="center">
+## Recognition
 
-```diff
-+ WorldQuant Brain - Research Consultant
-
-# Master Level
-# Top ~8% Globally
-# Quantitative Alpha Research
-# $2,000 Performance Bonus
-```
-
-</div>
+> ### WorldQuant Brain — Research Consultant
+> **Master Level** · Top **~8% globally** · **$2,000** performance bonus
+> Quantitative alpha research evaluated against a global pool of researchers.
 
 ---
 
-# Currently Exploring
+<!-- ===================== CURRENTLY ===================== -->
+
+## Currently Exploring
 
 ```yaml
-ai_agents:
-  - LangGraph orchestration
-  - Multi-agent reasoning
-  - Tool-using autonomous systems
+ai_engineering:
+  - Multi-agent orchestration with LangGraph
+  - Tool-using autonomous agents
+  - Production RAG at scale
 
-backend_systems:
-  - Event-driven architectures
-  - Distributed sync systems
-  - Real-time communication
+backend:
+  - Event-driven distributed systems
+  - CRDT-based offline sync
+  - Real-time collaboration infra
 
-learning:
-  - Advanced AI engineering
-  - Scalable SaaS infrastructure
-  - System design
+product:
+  - SaaS go-to-market for SMB India
+  - Pricing & retention metrics
 ```
 
 ---
 
+<!-- ===================== CTA ===================== -->
+
+## Let's Build Something
+
+I'm currently **open to Full-Time and Contract roles** in Full-Stack and AI Engineering — remote or India-based.
+
+<a href="mailto:sagarkotai9899@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/sagar-kotai-tech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=15&duration=3500&pause=1000&color=94A3B8&center=true&vCenter=true&width=620&lines=Build+cool+things.;Ship+real+systems.;Stay+dangerous." />
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=94A3B8&center=true&vCenter=true&width=620&lines=Design.+Build.+Ship.+Scale." />
 </div>
 
-<!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e40af,100:0b1220&height=140&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e40af,100:0b1220&height=120&section=footer"/>
